@@ -1,0 +1,101 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <title>Quick-Call Grok</title>
+    <style>
+      html, body {
+        margin: 0;
+        width: 100%;
+        height: 100%;
+        background: transparent;
+        overflow: hidden;
+        font-family: "Outfit", "Liberation Sans", sans-serif;
+        user-select: none;
+      }
+      .stage {
+        position: relative;
+        width: 100%;
+        height: 100%;
+      }
+      .menu {
+        display: none;
+        position: absolute;
+        right: 8px;
+        bottom: 92px;
+        width: 210px;
+        background: #f4ecdf;
+        color: #17140f;
+        border: 1px solid rgba(23, 20, 15, 0.12);
+        border-radius: 14px;
+        box-shadow: 0 18px 48px rgba(48, 32, 12, 0.16);
+        padding: 6px;
+        -webkit-app-region: no-drag;
+      }
+      .menu.open { display: flex; flex-direction: column; }
+      .menu button {
+        border: 0;
+        background: transparent;
+        text-align: left;
+        padding: 8px 10px;
+        border-radius: 10px;
+        font: inherit;
+        cursor: pointer;
+      }
+      .menu button:hover { background: #e8dcc8; }
+      .orb {
+        position: absolute;
+        right: 8px;
+        bottom: 8px;
+        width: 72px;
+        height: 72px;
+        border-radius: 50%;
+        border: 1px solid rgba(223, 242, 90, 0.75);
+        background: #17140f;
+        color: #dff25a;
+        display: flex;
+        flex-direction: column;
+        align-items: center;
+        justify-content: center;
+        gap: 2px;
+        box-shadow: 0 12px 30px rgba(20, 16, 10, 0.28);
+        cursor: grab;
+        touch-action: none;
+      }
+      .orb.live { background: #dff25a; color: #17140f; }
+      .orb span { font-size: 11px; letter-spacing: 0.04em; }
+      .more {
+        position: absolute;
+        right: 2px;
+        bottom: 68px;
+        width: 22px;
+        height: 22px;
+        border-radius: 50%;
+        border: 0;
+        background: #f4ecdf;
+        color: #17140f;
+        box-shadow: 0 4px 10px rgba(0, 0, 0, 0.16);
+        cursor: pointer;
+        -webkit-app-region: no-drag;
+      }
+      svg { display: block; }
+    </style>
+  </head>
+  <body>
+    <div class="stage">
+      <div class="menu" id="menu" role="menu">
+        <button type="button" id="call">Call Grok now</button>
+        <button type="button" id="hide">Hide floating button</button>
+        <button type="button" id="settings">Hotkey settings</button>
+      </div>
+      <button type="button" class="orb" id="orb" aria-label="Quick-Call Grok">
+        <svg viewBox="0 0 24 24" width="18" height="18" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" aria-hidden="true">
+          <path d="M4 10v4M8 7v10M12 4v16M16 7v10M20 10v4" />
+        </svg>
+        <span>Grok</span>
+      </button>
+      <button type="button" class="more" id="more" aria-label="Call button menu">▾</button>
+    </div>
+    <script src="./overlay.js"></script>
+  </body>
+</html>

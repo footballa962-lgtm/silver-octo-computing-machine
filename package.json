@@ -1,0 +1,28 @@
+{
+  "name": "deckhand",
+  "private": true,
+  "version": "0.1.0",
+  "type": "module",
+  "engines": {
+    "node": ">=20"
+  },
+  "scripts": {
+    "test": "node --test shared/*.test.mjs agent-runner/test/*.test.mjs",
+    "dev": "npm run dev -w @deckhand/web",
+    "build": "npm run build -w @deckhand/web",
+    "preview": "npm run preview -w @deckhand/web",
+    "check": "npm test && npm run build",
+    "runner": "npm start -w @deckhand/runner",
+    "runner:execute": "npm run execute -w @deckhand/runner",
+    "desktop": "npm start -w @deckhand/desktop",
+    "e2e": "node scripts/e2e.mjs"
+  },
+  "workspaces": [
+    "web",
+    "agent-runner",
+    "desktop"
+  ],
+  "devDependencies": {
+    "playwright": "^1.49.1"
+  }
+}
