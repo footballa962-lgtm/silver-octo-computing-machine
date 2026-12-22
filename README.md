@@ -1,6 +1,6 @@
-# Deckhand
+# Lightning
 
-Deckhand is a voice and text desktop agent. The default experience is a live sandbox in the browser: type or speak a command, watch the plan, and see an animated cursor carry it out on a small desk. A local runner can repeat the same plan on a real machine, and it stays in dry-run until you start it with execute mode.
+Lightning is a voice and text desktop agent. The default experience is a live sandbox in the browser: type or speak a command, watch the plan, and see an animated cursor carry it out on a small desk. A local runner can repeat the same plan on a real machine, and it stays in dry-run until you start it with execute mode.
 
 The same app includes an always-available Grok call:
 
@@ -37,7 +37,7 @@ npm run dev
 DECKHAND_URL=http://127.0.0.1:5173 npm run desktop
 ```
 
-Closing the window hides Deckhand to the tray. **Quit** in the tray menu exits. The floating button stays above other windows and can be dragged. Use its menu, the tray, or F11 to start a call.
+Closing the window hides Lightning to the tray. **Quit** in the tray menu exits. The floating button stays above other windows and can be dragged. Use its menu, the tray, or F11 to start a call.
 
 ## Local runner
 

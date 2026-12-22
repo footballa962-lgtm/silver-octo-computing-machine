@@ -1,7 +1,7 @@
 export const FALLBACK_ACCELERATOR = 'CommandOrControl+Shift+G';
 
 export const F11_NOTE =
-  'Browsers use F11 for fullscreen and often swallow it before a page can see it. macOS may bind F11 to Show Desktop. The desktop app registers F11 globally; if the OS or another app already owns it, Deckhand falls back to Ctrl/Cmd+Shift+G. F10 and a custom shortcut are available in Settings.';
+  'Browsers use F11 for fullscreen and often swallow it before a page can see it. macOS may bind F11 to Show Desktop. The desktop app registers F11 globally; if the OS or another app already owns it, Lightning falls back to Ctrl/Cmd+Shift+G. F10 and a custom shortcut are available in Settings.';
 
 export const PRESETS = [
   { id: 'f11', label: 'F11', accelerator: 'F11' },

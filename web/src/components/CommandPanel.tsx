@@ -50,7 +50,7 @@ export function CommandPanel({
       <div className="brand">
         <span className="mark" aria-hidden="true" />
         <div>
-          <h1>Deckhand</h1>
+          <h1>Lightning</h1>
           <p>Voice and text desktop agent</p>
         </div>
       </div>
@@ -149,7 +149,7 @@ export function CommandPanel({
         <div className="sr-only" role="status" data-testid="voice-status">{hint || placeholder}</div>
         {hint ? <p className="hint">{hint}</p> : null}
       </form>
-      <footer className="rail-foot">DH–01 · {mode === 'local' ? 'local runner' : 'sandbox desk'}</footer>
+      <footer className="rail-foot">LN–01 · {mode === 'local' ? 'local runner' : 'sandbox desk'}</footer>
     </aside>
   );
 }

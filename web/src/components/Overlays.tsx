@@ -36,7 +36,7 @@ export function RoadmapDrawer({ onClose }: { onClose: () => void }) {
       <aside className="drawer" data-testid="roadmap-drawer" role="dialog" aria-label="What's next">
         <button type="button" className="close-x" aria-label="Close roadmap" onClick={onClose}>×</button>
         <h2>What's next</h2>
-        <p>Deckhand is a proof of concept. The sandbox proves the command loop. A full computer-use agent needs four upgrades.</p>
+        <p>Lightning is a proof of concept. The sandbox proves the command loop. A full computer-use agent needs four upgrades.</p>
         {ROADMAP.map((item) => (
           <section key={item.title}>
             <h3>{item.title}</h3>

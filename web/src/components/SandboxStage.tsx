@@ -92,7 +92,7 @@ export function SandboxStage({
         <div className="stage-scale" style={{ transform: `scale(${scale})` }}>
           <div className="desk" data-testid="desk">
             <div className="menu">
-              <span>Deckhand Sandbox</span>
+              <span>Lightning Sandbox</span>
               <span>{now.toLocaleTimeString([], { hour: '2-digit', minute: '2-digit' })}</span>
             </div>
             <div className="sticky">Try: open Notes and type hello world</div>

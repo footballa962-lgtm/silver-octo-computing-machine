@@ -1,6 +1,6 @@
-# Deckhand desktop
+# Lightning desktop
 
-The Electron shell wraps the same Deckhand web app. It does not replace the sandbox or the local runner.
+The Electron shell wraps the same Lightning web app. It does not replace the sandbox or the local runner.
 
 ## Start
 
@@ -22,7 +22,7 @@ DECKHAND_URL=http://127.0.0.1:5173 npm run desktop
 - The tray or menu-bar icon opens **Call Grok Now**, **Show/Hide Floating Button**, **Hotkey Settings**, and **Quit**.
 - **F11** is registered with `globalShortcut`, so it starts the call even when another app is focused. The main window is shown and the voice session starts, or the command box is focused if a call is already live.
 
-If F11 is already taken, Deckhand registers **Ctrl/Cmd+Shift+G** and says so in Settings. You can also choose F10 or record a custom shortcut. The choice is stored in the app's user data.
+If F11 is already taken, Lightning registers **Ctrl/Cmd+Shift+G** and says so in Settings. You can also choose F10 or record a custom shortcut. The choice is stored in the app's user data.
 
 Closing the main window hides it. **Quit** exits and releases the global shortcut.
 

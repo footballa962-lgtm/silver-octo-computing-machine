@@ -341,7 +341,7 @@ export function App() {
     setPlans((current) => [...current, plan]);
     setChat((current) => [...current, ...items, { id: nid('m'), kind: 'plan', planId: plan.id }]);
     setDraft('');
-    if (confirmRef.current) return { ok: true, message: 'Waiting for confirmation in Deckhand.' };
+    if (confirmRef.current) return { ok: true, message: 'Waiting for confirmation in Lightning.' };
     const summary = await executePlan(plan);
     return { ok: true, message: summary || 'Plan finished.' };
   }
@@ -602,7 +602,7 @@ export function App() {
   }, []);
 
   const placeholder = !call
-    ? 'Tell Deckhand what to do…'
+    ? 'Tell Lightning what to do…'
     : call.unavailable
       ? 'No microphone in this browser — type instead'
       : call.phase === 'connecting'

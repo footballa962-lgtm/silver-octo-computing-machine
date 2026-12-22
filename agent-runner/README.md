@@ -1,6 +1,6 @@
-# Deckhand local runner
+# Lightning local runner
 
-The runner turns a parsed Deckhand plan into operating-system actions. It listens on `http://127.0.0.1:3921`.
+The runner turns a parsed Lightning plan into operating-system actions. It listens on `http://127.0.0.1:3921`.
 
 ## Dry-run (default)
 

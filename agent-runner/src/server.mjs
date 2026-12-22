@@ -163,7 +163,7 @@ const isMain = process.argv[1] && import.meta.url === pathToFileURL(process.argv
 if (isMain) {
   const execute = process.argv.includes('--execute');
   const started = await startServer({ execute });
-  console.log(`Deckhand runner on ${started.url}`);
+  console.log(`Lightning runner on ${started.url}`);
   console.log(execute
     ? 'Execute mode is ON. Real keystrokes and clicks are allowed.'
     : 'Execute mode is OFF. Every request is a dry run. Start with --execute to allow real input.');

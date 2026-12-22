@@ -24,7 +24,7 @@ const DESTRUCTIVE = [
 export function destructiveReason(text) {
   for (const pattern of DESTRUCTIVE) {
     if (pattern.test(text)) {
-      return 'Blocked a destructive command. Deckhand will not type or run it.';
+      return 'Blocked a destructive command. Lightning will not type or run it.';
     }
   }
   return null;

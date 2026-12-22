@@ -42,14 +42,14 @@ export function createDesktop() {
         loadedUrl: '',
         title: 'New tab',
         kicker: '',
-        body: 'Type a URL or ask Deckhand to navigate.',
+        body: 'Type a URL or ask Lightning to navigate.',
       },
       terminal: {
         ...WINDOW_DEFAULTS.terminal,
         open: false,
         z: 0,
         input: '',
-        lines: ['Deckhand sandbox shell. Type help.'],
+        lines: ['Lightning sandbox shell. Type help.'],
       },
     },
     focus: null,
@@ -218,7 +218,7 @@ export function pageForUrl(href) {
     return {
       title: 'Example Domain',
       kicker: host,
-      body: 'This is a sandbox page for example.com. Deckhand is showing a local stand-in so navigation works with no network.',
+      body: 'This is a sandbox page for example.com. Lightning is showing a local stand-in so navigation works with no network.',
     };
   }
   return {

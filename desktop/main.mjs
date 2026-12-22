@@ -202,7 +202,7 @@ function createMain() {
     height: 840,
     minWidth: 880,
     minHeight: 640,
-    title: 'Deckhand',
+    title: 'Lightning',
     backgroundColor: '#f4ecdf',
     icon: iconImage(),
     show: false,
@@ -237,7 +237,7 @@ function createTray() {
     console.error(error instanceof Error ? error.message : error);
     return;
   }
-  tray.setToolTip('Deckhand — Call Grok');
+  tray.setToolTip('Lightning — Call Grok');
   const menu = Menu.buildFromTemplate(trayTemplate({
     onCall: startCall,
     onToggle: () => setOverlayVisible(!overlayVisible),
@@ -299,7 +299,7 @@ if (!locked) {
     } else if (hotkeyState.fallback) {
       console.error(hotkeyState.note);
     } else {
-      console.log(`Deckhand global shortcut: ${hotkeyState.active}`);
+      console.log(`Lightning global shortcut: ${hotkeyState.active}`);
     }
   });
 

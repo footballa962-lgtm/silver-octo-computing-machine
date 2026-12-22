@@ -7,7 +7,7 @@ export const DESKTOP_TOOL = {
   type: 'function',
   name: 'run_desktop_command',
   description:
-    'Run one natural-language desktop command through Deckhand. Use it when the user asks to open an app, type, click, press a key, navigate, or wait.',
+    'Run one natural-language desktop command through Lightning. Use it when the user asks to open an app, type, click, press a key, navigate, or wait.',
   parameters: {
     type: 'object',
     properties: {
@@ -21,7 +21,7 @@ export const DESKTOP_TOOL = {
 };
 
 export const VOICE_INSTRUCTIONS = [
-  'You are Grok on a live voice call inside Deckhand, a desktop agent.',
+  'You are Grok on a live voice call inside Lightning, a desktop agent.',
   'Speak in one or two short sentences.',
   'When the user asks you to do something on the computer, call run_desktop_command with their request.',
   'Tell them what the tool result says. Do not claim you clicked, typed, or opened anything the tool did not confirm.',

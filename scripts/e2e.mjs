@@ -76,7 +76,7 @@ async function main() {
 
     await page.goto(preview, { waitUntil: 'networkidle' });
     await page.getByTestId('floating-call').waitFor();
-    await page.getByRole('heading', { name: 'Deckhand' }).waitFor();
+    await page.getByRole('heading', { name: 'Lightning' }).waitFor();
 
     await page.getByTestId('example-chip').filter({ hasText: 'Open Notes and type hello world' }).click();
     await page.getByTestId('notes-text').waitFor();
@@ -149,15 +149,15 @@ async function main() {
     await page.getByTestId('menu-call').click();
     await page.waitForFunction(() => {
       const status = document.querySelector('[data-testid="voice-status"]')?.textContent || '';
-      return status !== 'Tell Deckhand what to do…';
+      return status !== 'Tell Lightning what to do…';
     });
     await page.getByTestId('send-button').click();
-    await page.waitForFunction(() => document.querySelector('[data-testid="voice-status"]')?.textContent === 'Tell Deckhand what to do…');
+    await page.waitForFunction(() => document.querySelector('[data-testid="voice-status"]')?.textContent === 'Tell Lightning what to do…');
 
     await page.keyboard.press('F11');
     await page.waitForTimeout(400);
     const afterF11 = await page.getByTestId('voice-status').innerText();
-    const f11Started = afterF11 !== 'Tell Deckhand what to do…';
+    const f11Started = afterF11 !== 'Tell Lightning what to do…';
     if (f11Started) {
       await page.getByTestId('send-button').click();
     }
@@ -171,11 +171,11 @@ async function main() {
     await page.keyboard.press('F10');
     await page.waitForFunction(() => {
       const status = document.querySelector('[data-testid="voice-status"]')?.textContent || '';
-      return status !== 'Tell Deckhand what to do…';
+      return status !== 'Tell Lightning what to do…';
     });
     await page.keyboard.press('Escape');
     await page.keyboard.press('Escape');
-    await page.waitForFunction(() => document.querySelector('[data-testid="voice-status"]')?.textContent === 'Tell Deckhand what to do…');
+    await page.waitForFunction(() => document.querySelector('[data-testid="voice-status"]')?.textContent === 'Tell Lightning what to do…');
 
     await page.getByTestId('roadmap-button').click();
     await page.getByTestId('roadmap-drawer').waitFor();
@@ -200,7 +200,7 @@ async function main() {
     await page.waitForFunction(() => (document.querySelector('[data-testid="trace"]')?.textContent || '').includes('Dry run'));
 
     await page.setViewportSize({ width: 390, height: 844 });
-    await page.getByRole('heading', { name: 'Deckhand' }).waitFor();
+    await page.getByRole('heading', { name: 'Lightning' }).waitFor();
     const overflow = await page.evaluate(() => document.documentElement.scrollWidth - window.innerWidth);
     if (overflow > 24) failures.push(`Mobile layout overflows by ${overflow}px`);
 

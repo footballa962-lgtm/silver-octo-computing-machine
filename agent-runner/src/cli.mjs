@@ -4,7 +4,7 @@ import { executePlan } from './execute.mjs';
 
 const args = process.argv.slice(2);
 if (args.includes('--help') || args.includes('-h')) {
-  console.log(`Deckhand local runner
+  console.log(`Lightning local runner
 
 Usage
   node src/cli.mjs --dry-run "open Notes and type hello world"
